@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocrsolution"
+version = "0.1.0"
+description = "Online/offline OCR solution built with FastAPI and pytesseract."
+authors = [
+    { name = "Your Name" }
+]
+
+[project.dependencies]
+# dependencies must be a list of strings below; inline tables are not allowed
+
+[project]
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pytesseract",
+    "opencv-python",
+    "pillow"
+]
+
+[project.optional-dependencies]
+test = [ "pytest" ]
